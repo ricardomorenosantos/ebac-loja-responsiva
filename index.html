@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EBAC Sports - Loja Virtual</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Segoe UI', sans-serif; background: #f5f5f5; color: #333; }
+    header { background: #1a1a2e; color: #fff; padding: 16px 24px; display: flex; align-items: center; justify-content: space-between; }
+    header h1 { font-size: 1.4rem; letter-spacing: 1px; }
+    nav a { color: #ccc; text-decoration: none; margin-left: 20px; font-size: 0.9rem; }
+    nav a:hover { color: #fff; }
+    .sobre { background: #fff; padding: 48px 24px; max-width: 1100px; margin: 32px auto; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); display: flex; gap: 40px; align-items: center; }
+    .sobre img { width: 280px; height: 280px; object-fit: cover; border-radius: 12px; flex-shrink: 0; }
+    .sobre-texto h2 { font-size: 1.6rem; margin-bottom: 12px; color: #1a1a2e; }
+    .sobre-texto p { color: #555; line-height: 1.7; }
+    .produtos-section { max-width: 1100px; margin: 32px auto; padding: 0 24px; }
+    .produtos-section h2 { font-size: 1.4rem; margin-bottom: 24px; color: #1a1a2e; text-align: center; }
+    .produtos-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .produto-card { background: #fff; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); overflow: hidden; transition: transform 0.2s; }
+    .produto-card:hover { transform: translateY(-4px); }
+    .produto-card img { width: 100%; height: 180px; object-fit: cover; }
+    .produto-info { padding: 16px; }
+    .produto-info h3 { font-size: 1rem; margin-bottom: 6px; color: #1a1a2e; }
+    .produto-info p { font-size: 0.85rem; color: #666; margin-bottom: 12px; line-height: 1.5; }
+    .btn-carrinho { width: 100%; padding: 10px; background: #e74c3c; color: #fff; border: none; border-radius: 8px; cursor: pointer; font-size: 0.9rem; font-weight: 600; }
+    .btn-carrinho:hover { background: #c0392b; }
+    footer { background: #1a1a2e; color: #aaa; text-align: center; padding: 24px; margin-top: 48px; font-size: 0.85rem; }
+    @media (min-width: 641px) and (max-width: 1023px) {
+      .sobre { flex-direction: column; text-align: center; }
+      .sobre img { width: 200px; height: 200px; }
+      .produtos-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 640px) {
+      header { flex-direction: column; gap: 12px; text-align: center; }
+      nav a { margin: 0 8px; }
+      .sobre { flex-direction: column; text-align: center; padding: 24px 16px; }
+      .sobre img { width: 160px; height: 160px; }
+      .produtos-grid { grid-template-columns: 1fr; }
+      .produtos-section { padding: 0 16px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>EBAC Sports</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Produtos</a>
+      <a href="#">Sobre</a>
+      <a href="#">Contato</a>
+    </nav>
+  </header>
+  <section class="sobre">
+    <img src="https://fake-api-tau.vercel.app/ebac_sports/bola.webp" alt="Nossa loja" />
+    <div class="sobre-texto">
+      <h2>Sobre a EBAC Sports</h2>
+      <p>Somos uma loja apaixonada pelo esporte, com mais de 10 anos de experiência no mercado. Oferecemos os melhores equipamentos e acessórios para atletas de todos os níveis, desde iniciantes até profissionais.</p>
+      <p style="margin-top: 12px;">Visite nossa loja e encontre tudo que você precisa para o seu esporte favorito! Entrega para todo o Brasil.</p>
+    </div>
+  </section>
+  <section class="produtos-section">
+    <h2>Nossos Produtos</h2>
+    <div class="produtos-grid">
+      <div class="produto-card">
+        <img src="https://fake-api-tau.vercel.app/ebac_sports/bola.webp" alt="Bola de Futebol" />
+        <div class="produto-info">
+          <h3>Bola de Futebol Pro</h3>
+          <p>Bola oficial de futebol campo, costura reforcada e alta durabilidade.</p>
+          <button class="btn-carrinho">Adicionar ao Carrinho</button>
+        </div>
+      </div>
+      <div class="produto-card">
+        <img src="https://fake-api-tau.vercel.app/ebac_sports/tenis.webp" alt="Tenis Esportivo" />
+        <div class="produto-info">
+          <h3>Tenis Esportivo Runner</h3>
+          <p>Conforto e performance para suas corridas diarias. Solado antiderrapante.</p>
+          <button class="btn-carrinho">Adicionar ao Carrinho</button>
+        </div>
+      </div>
+      <div class="produto-card">
+        <img src="https://fake-api-tau.vercel.app/ebac_sports/camiseta.webp" alt="Camiseta Esportiva" />
+        <div class="produto-info">
+          <h3>Camiseta Dry Fit</h3>
+          <p>Tecido respiravel que mantem voce seco durante os treinos mais intensos.</p>
+          <button class="btn-carrinho">Adicionar ao Carrinho</button>
+        </div>
+      </div>
+      <div class="produto-card">
+        <img src="https://fake-api-tau.vercel.app/ebac_sports/luva.webp" alt="Luva de Treino" />
+        <div class="produto-info">
+          <h3>Luva de Treino</h3>
+          <p>Protecao e aderencia para musculacao e artes marciais. Tamanhos P, M e G.</p>
+          <button class="btn-carrinho">Adicionar ao Carrinho</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer><p>&copy; 2024 EBAC Sports. Todos os direitos reservados.</p></footer>
+</body>
+</html>
